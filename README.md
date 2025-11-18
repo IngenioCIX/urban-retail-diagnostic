@@ -39,7 +39,7 @@ Developed by **Aídah R. Gil** | [Ingenio CIX](https://github.com/IngenioCIX)
 Applied research in innovation typologies, jurisdictional competitiveness, and institutional performance modeling.
 
 For consulting on strategic positioning or custom implementations:  
-📧 ARG383@gmail.com
+📧 founder@ingeniocix.com
 
 ## License
 
